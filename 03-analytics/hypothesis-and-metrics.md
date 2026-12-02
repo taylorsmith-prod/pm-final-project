@@ -1,15 +1,15 @@
 # Hypothesis & Success Metrics (Module 3)
 
 ## Pre-work · Hypothesis check
-- **Role , who you are solving for (from M2):** Diego, a delivery driver with 3 years on the job
-- **Goal , what this user is ultimately trying to achieve:** To confirm each delivery quickly and move to the next stop without the app slowing him down.
-- **Friction / moment of misery , the specific pain blocking their goal:** Marking a stop delivered takes 3 taps across 3 screens.
-- **Current workaround , the external tool or manual process they rely on (M2):** He texts his dispatcher instead of using the app.
+- **Role , who you are solving for (from M2):** Fleet Coordinator (dispatcher), the person who assigns routes and closes out the day's compliance, handoff, and reporting.
+- **Goal , what this user is ultimately trying to achieve:** Assign routes and close out the day's compliance, handoff, and daily report quickly, so the fleet keeps moving and nothing slows them down after assignment.
+- **Friction / moment of misery , the specific pain blocking their goal:** Coordinators leave the assignment screen, navigate through other modules, and type route, driver, vehicle, and assignment time by hand.
+- **Current workaround , the external tool or manual process they rely on (M2):** They finish the work outside the tool, in spreadsheets, phone calls, paper manifests, screenshots, WhatsApp, and texts. The funnel shows where coordinators stop progressing, not where they go, and M2 has no coordinator-specific compliance quote, so an interview line about compliance would ground this better.
 - **Problem Hook , your one-sentence framing of the business crisis (M1):** RouteLogic’s dispatchers are abandoning the product for spreadsheets and phone calls at the exact moment speed matters most, and unless we restore frontline simplicity within 12 months, our largest enterprise account and our position as the fleet operating system of choice will go to a leaner competitor.
 - **Value Proposition , the outcome your initiative promised to deliver (M1):** RouteLogic Velocity gives dispatchers and fleet coordinators the fastest way to handle a live disruption, with everything else out of their way, while keeping the full enterprise power of RouteLogic one layer away for the teams that need it.
 
 ## Read your data snapshots
-- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** _(not filled in)_
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** It aligns
 - **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** _(not filled in)_
 - **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** _(not filled in)_
 - **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** Confirms: Drivers use the three core features heavily (88%, 72%, 64%). Their use of the rest is low: Shift Scheduling 15%, AI Predictive ETAs 11%, Financial Reporting 3%. That supports your strategy of cutting legacy noise so the everyday work is fastest.
