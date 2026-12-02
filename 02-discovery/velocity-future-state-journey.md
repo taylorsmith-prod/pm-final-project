@@ -1,47 +1,48 @@
-# RouteLogic Velocity: Diego's Future-State Journey
+# RouteLogic Velocity: Fleet Coordinator's Future-State Journey
 
 **Strategy:** Reclaim operational simplicity by stripping away legacy noise, so the tool is the fastest way to do everyday work.
 
-**Persona:** Diego, delivery driver (3 years). He wants to confirm each delivery quickly and move to the next stop without the app slowing him down.
+**Persona:** Fleet Coordinator (dispatcher). They want to assign and reassign routes quickly, trust what the board shows, and close out compliance without leaving the product, so the fleet keeps moving.
 
 ## Timeline
 
 ```
- (1) Arrive  ------>  (2) Complete  ------>  (3) Sync  ------>  (4) Adapt
- Home screen          One tap                Auto status         Push reroute
- BUG-2079             BUG-2055               BUG-2061, 2072      BUG-2044
- [ driver moment ]    [ driver moment ]      [ dispatcher-linked moment ]
+ (1) Start  ------>  (2) Reassign  ------>  (3) Trust  ------>  (4) Close out
+ Fleet view          One step                the board           Compliance
+ UXR-04, M3          UXR-02, BUG-2044        UXR-09, BUG-2072    M3 data
+ [ coordinator ]     [ driver-linked ]       [ driver-linked ]   [ coordinator ]
 ```
 
 ## The 4 Stages
 
-### 1. Arrive at the Stop
-- **User Action:** Opens Velocity home, sees current stop and Delivered button -> zero menu hunting.
-- **Internal State:** Glances at screen one-handed -> feels calm and in control.
-- **Pain Point Addressed:** Core actions on home screen -> fixes buried Start Route and Mark Delivered (BUG-2079).
+### 1. Start from the Core
+- **User Action:** Opens Velocity, lands on the fleet view with Assign Routes and the live board up front -> zero menu hunting.
+- **Internal State:** Sees what the day needs at a glance -> feels in control.
+- **Pain Point Addressed:** Core actions on the home screen -> fixes the sprawl that hides the 5% frontline users need (UXR-04) and the 8.2-minute Assign Routes step against a 4.0 benchmark (M3).
 
-### 2. Complete in One Tap
-- **User Action:** Taps Delivered once -> stop closes in one step, hands stay free.
-- **Internal State:** Finishes with package still in hand -> feels the app keeps pace.
-- **Pain Point Addressed:** One tap replaces three screens -> removes the reason to text (BUG-2055).
+### 2. Reassign in One Step
+- **User Action:** Reassigns a route after a disruption -> change pushes to the driver at once, no side message.
+- **Internal State:** Trusts the change will land -> feels safe moving on to the next problem.
+- **Pain Point Addressed:** Push on route change -> replaces the 8-15 minute lag and the WhatsApp group (UXR-02, BUG-2044).
 
-### 3. Sync Without Texting
-- **User Action:** Moves to next stop -> status reaches dispatcher board automatically, no text needed.
-- **Internal State:** Stops double-checking the app -> feels finished, no backup message needed.
-- **Pain Point Addressed:** Photo retry queue, live status -> fixes silent failures and stale boards (BUG-2061, BUG-2072).
+### 3. Trust the Board
+- **User Action:** Glances at the dispatch board -> stop status reflects what drivers have done, no chat check needed.
+- **Internal State:** Stops cross-checking messages -> feels the board is the real system.
+- **Pain Point Addressed:** Live status -> fixes the 20-60 minute lag and stale "in progress" stops (UXR-09, BUG-2072).
 
-### 4. Adapt to Disruption
-- **User Action:** Receives pushed reroute from dispatcher -> acts within seconds, avoids wrong turns.
-- **Internal State:** Trusts the route is current -> feels backed by dispatch, not alone.
-- **Pain Point Addressed:** Push on route change -> replaces the 8-15 minute lag (BUG-2044).
+### 4. Close Out Compliance in One Click
+- **User Action:** Clicks Log compliance on an assigned route -> pre-filled checklist, one tap per check, one Submit.
+- **Internal State:** Confirms instead of retyping -> feels the paperwork no longer takes over the day.
+- **Pain Point Addressed:** Pre-filled single-screen checklist -> collapses the 14.6-minute compliance log (3.0 benchmark, 48% completion) (M3 workflow snapshot).
 
 ## 3 Competitive Advantages Over the Manual Workaround
 
-1. **Structured record:** One tap creates a timestamped stop event -> auditable proof a text message can't provide.
-2. **Automatic sync:** Status flows to the dispatcher board -> no manual reconciliation of messages.
-3. **Reporting-ready data:** Every completed stop lands in the system of record -> strengthens the admin reporting enterprise buyers value.
+1. **One reassignment, one record:** The change is made in the system and pushed to the driver with a timestamp -> auditable, where a WhatsApp message isn't tied to the route.
+2. **Single source of truth:** The board becomes the real system -> no reconciling chat messages against the dashboard.
+3. **Reporting-ready compliance:** The pre-filled checklist writes to the existing compliance record -> Manager Reporting output stays the same, protecting what enterprise buyers value.
 
 ## Notes
 
-- Internal State entries are interpretations of UXR-01 and should be validated in follow-up research.
-- The photo retry queue (Stage 3) and push notification (Stage 4) go beyond the stated Strategy and Value Prop; confirm scope.
+- Internal State entries are interpretations of UXR-02 and UXR-09 and should be validated in follow-up research.
+- The push notification (Stage 2) and live status sync (Stage 3) go beyond B1, whose PRD excludes push and driver-facing alerts; confirm scope.
+- Stage 4 rests on M3 data, because the M2 research has no coordinator quote about compliance logging.
