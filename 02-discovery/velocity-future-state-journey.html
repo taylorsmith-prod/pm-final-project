@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RouteLogic Velocity: Diego's Future-State Journey</title>
+<title>RouteLogic Velocity: Fleet Coordinator’s Future-State Journey</title>
 <style>
   :root {
     --ink: #14232e;
@@ -11,10 +11,10 @@
     --paper: #f4f6f8;
     --card: #ffffff;
     --line: #c9d3da;
-    --driver: #0e7c7b;
-    --driver-bg: #e3f3f2;
-    --dispatch: #4a3fa0;
-    --dispatch-bg: #ebe9f8;
+    --coord: #0e7c7b;
+    --coord-bg: #e3f3f2;
+    --linked: #4a3fa0;
+    --linked-bg: #ebe9f8;
     --pain: #8a4b00;
     --pain-bg: #fcefd9;
   }
@@ -36,8 +36,8 @@
     content: ""; display: inline-block; width: 11px; height: 11px;
     border-radius: 2px; margin-right: 7px; vertical-align: -1px;
   }
-  .legend .l-driver::before { background: var(--driver); }
-  .legend .l-dispatch::before { background: var(--dispatch); }
+  .legend .l-coord::before { background: var(--coord); }
+  .legend .l-linked::before { background: var(--linked); }
 
   .timeline {
     list-style: none; margin: 0; padding: 0;
@@ -57,17 +57,17 @@
     margin: 0 auto 14px;
     border: 4px solid var(--paper);
   }
-  .driver .marker { background: var(--driver); }
-  .dispatch .marker { background: var(--dispatch); }
+  .coord .marker { background: var(--coord); }
+  .linked .marker { background: var(--linked); }
   .card {
     background: var(--card);
     border: 1px solid var(--line);
-    border-top: 4px solid var(--driver);
+    border-top: 4px solid var(--coord);
     border-radius: 6px;
     padding: 16px 16px 14px;
     height: calc(100% - 54px);
   }
-  .dispatch .card { border-top-color: var(--dispatch); }
+  .linked .card { border-top-color: var(--linked); }
   .card h2 { font-size: 17px; margin: 0 0 12px; line-height: 1.25; }
   .field { margin: 0 0 12px; }
   .field:last-child { margin-bottom: 0; }
@@ -105,54 +105,54 @@
 </head>
 <body>
 <main>
-  <h1>RouteLogic Velocity: Diego's future-state journey</h1>
+  <h1>RouteLogic Velocity: Fleet Coordinator’s future-state journey</h1>
   <p class="sub">Reclaim operational simplicity by stripping away legacy noise, so the tool is the fastest way to do everyday work.</p>
-  <p class="persona">Persona: Diego, delivery driver (3 years). He wants to confirm each delivery quickly and move to the next stop without the app slowing him down.</p>
+  <p class="persona">Persona: Fleet Coordinator (dispatcher). They want to assign and reassign routes quickly, trust what the board shows, and close out compliance without leaving the product, so the fleet keeps moving.</p>
 
-  <p class="legend"><span class="l-driver">Driver moment</span><span class="l-dispatch">Dispatcher-linked moment</span></p>
+  <p class="legend"><span class="l-coord">Coordinator moment</span><span class="l-linked">Driver-linked moment</span></p>
 
   <ol class="timeline">
-    <li class="stage driver">
+    <li class="stage coord">
       <div class="marker">1</div>
       <div class="card">
-        <h2>Arrive at the stop</h2>
+        <h2>Start from the core</h2>
         <dl>
-          <div class="field"><dt>User action</dt><dd>Opens Velocity home, sees current stop and Delivered button -&gt; zero menu hunting.</dd></div>
-          <div class="field"><dt>Internal state</dt><dd>Glances at screen one-handed -&gt; feels calm and in control.</dd></div>
-          <div class="field pain"><dt>Pain point addressed</dt><dd>Core actions on home screen -&gt; fixes buried Start Route and Mark Delivered (BUG-2079).</dd></div>
+          <div class="field"><dt>User action</dt><dd>Opens Velocity, lands on the fleet view with Assign Routes and the live board up front -&gt; zero menu hunting.</dd></div>
+          <div class="field"><dt>Internal state</dt><dd>Sees what the day needs at a glance -&gt; feels in control.</dd></div>
+          <div class="field pain"><dt>Pain point addressed</dt><dd>Core actions on the home screen -&gt; fixes the sprawl that hides the 5% frontline users need (UXR-04) and the 8.2-minute Assign Routes step against a 4.0 benchmark (M3).</dd></div>
         </dl>
       </div>
     </li>
-    <li class="stage driver">
+    <li class="stage linked">
       <div class="marker">2</div>
       <div class="card">
-        <h2>Complete in one tap</h2>
+        <h2>Reassign in one step</h2>
         <dl>
-          <div class="field"><dt>User action</dt><dd>Taps Delivered once -&gt; stop closes in one step, hands stay free.</dd></div>
-          <div class="field"><dt>Internal state</dt><dd>Finishes with package still in hand -&gt; feels the app keeps pace.</dd></div>
-          <div class="field pain"><dt>Pain point addressed</dt><dd>One tap replaces three screens -&gt; removes the reason to text (BUG-2055).</dd></div>
+          <div class="field"><dt>User action</dt><dd>Reassigns a route after a disruption -&gt; change pushes to the driver at once, no side message.</dd></div>
+          <div class="field"><dt>Internal state</dt><dd>Trusts the change will land -&gt; feels safe moving on to the next problem.</dd></div>
+          <div class="field pain"><dt>Pain point addressed</dt><dd>Push on route change -&gt; replaces the 8-15 minute lag and the WhatsApp group (UXR-02, BUG-2044).</dd></div>
         </dl>
       </div>
     </li>
-    <li class="stage dispatch">
+    <li class="stage linked">
       <div class="marker">3</div>
       <div class="card">
-        <h2>Sync without texting</h2>
+        <h2>Trust the board</h2>
         <dl>
-          <div class="field"><dt>User action</dt><dd>Moves to next stop -&gt; status reaches dispatcher board automatically, no text needed.</dd></div>
-          <div class="field"><dt>Internal state</dt><dd>Stops double-checking the app -&gt; feels finished, no backup message needed.</dd></div>
-          <div class="field pain"><dt>Pain point addressed</dt><dd>Photo retry queue, live status -&gt; fixes silent failures and stale boards (BUG-2061, BUG-2072).</dd></div>
+          <div class="field"><dt>User action</dt><dd>Glances at the dispatch board -&gt; stop status reflects what drivers have done, no chat check needed.</dd></div>
+          <div class="field"><dt>Internal state</dt><dd>Stops cross-checking messages -&gt; feels the board is the real system.</dd></div>
+          <div class="field pain"><dt>Pain point addressed</dt><dd>Live status -&gt; fixes the 20-60 minute lag and stale "in progress" stops (UXR-09, BUG-2072).</dd></div>
         </dl>
       </div>
     </li>
-    <li class="stage dispatch">
+    <li class="stage coord">
       <div class="marker">4</div>
       <div class="card">
-        <h2>Adapt to disruption</h2>
+        <h2>Close out compliance in one click</h2>
         <dl>
-          <div class="field"><dt>User action</dt><dd>Receives pushed reroute from dispatcher -&gt; acts within seconds, avoids wrong turns.</dd></div>
-          <div class="field"><dt>Internal state</dt><dd>Trusts the route is current -&gt; feels backed by dispatch, not alone.</dd></div>
-          <div class="field pain"><dt>Pain point addressed</dt><dd>Push on route change -&gt; replaces the 8-15 minute lag (BUG-2044).</dd></div>
+          <div class="field"><dt>User action</dt><dd>Clicks Log compliance on an assigned route -&gt; pre-filled checklist, one tap per check, one Submit.</dd></div>
+          <div class="field"><dt>Internal state</dt><dd>Confirms instead of retyping -&gt; feels the paperwork no longer takes over the day.</dd></div>
+          <div class="field pain"><dt>Pain point addressed</dt><dd>Pre-filled single-screen checklist -&gt; collapses the 14.6-minute compliance log (3.0 benchmark, 48% completion) (M3 workflow snapshot).</dd></div>
         </dl>
       </div>
     </li>
@@ -161,13 +161,13 @@
   <section class="advantages">
     <h2>Competitive advantages over the manual workaround</h2>
     <ol>
-      <li><strong>Structured record:</strong> One tap creates a timestamped stop event -&gt; auditable proof a text message can't provide.</li>
-      <li><strong>Automatic sync:</strong> Status flows to the dispatcher board -&gt; no manual reconciliation of messages.</li>
-      <li><strong>Reporting-ready data:</strong> Every completed stop lands in the system of record -&gt; strengthens the admin reporting enterprise buyers value.</li>
+      <li><strong>One reassignment, one record:</strong> The change is made in the system and pushed to the driver with a timestamp -&gt; auditable, where a WhatsApp message isn't tied to the route.</li>
+      <li><strong>Single source of truth:</strong> The board becomes the real system -&gt; no reconciling chat messages against the dashboard.</li>
+      <li><strong>Reporting-ready compliance:</strong> The pre-filled checklist writes to the existing compliance record -&gt; Manager Reporting output stays the same, protecting what enterprise buyers value.</li>
     </ol>
   </section>
 
-  <p class="note">Internal state entries are interpretations of UXR-01 and should be validated in follow-up research. The photo retry queue (Stage 3) and push notification (Stage 4) go beyond the stated Strategy and Value Prop; confirm scope.</p>
+  <p class="note">Internal state entries are interpretations of UXR-02 and UXR-09 and should be validated in follow-up research. The push notification (Stage 2) and live status sync (Stage 3) go beyond B1, whose PRD excludes push and driver-facing alerts; confirm scope. Stage 4 rests on M3 data, because the M2 research has no coordinator quote about compliance logging.</p>
 </main>
 </body>
 </html>
